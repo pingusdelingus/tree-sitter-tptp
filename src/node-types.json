@@ -1,0 +1,778 @@
+[
+  {
+    "type": "annotated_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "cnf_annotated",
+          "named": true
+        },
+        {
+          "type": "fof_annotated",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "annotations",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "optional_info",
+          "named": true
+        },
+        {
+          "type": "source",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "atomic_word",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "single_quoted",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "cnf_annotated",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "annotations",
+          "named": true
+        },
+        {
+          "type": "cnf_formula",
+          "named": true
+        },
+        {
+          "type": "formula_role",
+          "named": true
+        },
+        {
+          "type": "name",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "cnf_disjunction",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "cnf_literal",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "cnf_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "cnf_disjunction",
+          "named": true
+        },
+        {
+          "type": "cnf_formula",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "cnf_literal",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_atomic_formula",
+          "named": true
+        },
+        {
+          "type": "fof_infix_unary",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "file_name",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "single_quoted",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_annotated",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "annotations",
+          "named": true
+        },
+        {
+          "type": "fof_formula",
+          "named": true
+        },
+        {
+          "type": "formula_role",
+          "named": true
+        },
+        {
+          "type": "name",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_atomic_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "atomic_word",
+          "named": true
+        },
+        {
+          "type": "fof_defined_infix_formula",
+          "named": true
+        },
+        {
+          "type": "fof_system_atomic_formula",
+          "named": true
+        },
+        {
+          "type": "fof_term",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_binary_assoc",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_unit_formula",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_binary_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_binary_assoc",
+          "named": true
+        },
+        {
+          "type": "fof_binary_nonassoc",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_binary_nonassoc",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_unit_formula",
+          "named": true
+        },
+        {
+          "type": "nonassoc_connective",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_defined_infix_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_term",
+          "named": true
+        },
+        {
+          "type": "infix_equality",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_binary_formula",
+          "named": true
+        },
+        {
+          "type": "fof_unary_formula",
+          "named": true
+        },
+        {
+          "type": "fof_unitary_formula",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_infix_unary",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_term",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_quantified_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_unit_formula",
+          "named": true
+        },
+        {
+          "type": "variable",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_system_atomic_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_term",
+          "named": true
+        },
+        {
+          "type": "system_functor",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_term",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "function_term",
+          "named": true
+        },
+        {
+          "type": "variable",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_unary_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_unit_formula",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_unit_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_unary_formula",
+          "named": true
+        },
+        {
+          "type": "fof_unitary_formula",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "fof_unitary_formula",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "fof_atomic_formula",
+          "named": true
+        },
+        {
+          "type": "fof_formula",
+          "named": true
+        },
+        {
+          "type": "fof_quantified_formula",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "formula_role",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "formula_selection",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "name",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "function_term",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "atomic_word",
+          "named": true
+        },
+        {
+          "type": "fof_term",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "general_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "general_term",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "general_term",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "atomic_word",
+          "named": true
+        },
+        {
+          "type": "general_list",
+          "named": true
+        },
+        {
+          "type": "general_term",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "include_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "file_name",
+          "named": true
+        },
+        {
+          "type": "formula_selection",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "name",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "atomic_word",
+          "named": true
+        },
+        {
+          "type": "integer",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "nonassoc_connective",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "optional_info",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "general_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "source",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "general_term",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "tptp_input",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tptp_input",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "annotated_formula",
+          "named": true
+        },
+        {
+          "type": "include_statement",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "!",
+    "named": false
+  },
+  {
+    "type": "!=",
+    "named": false
+  },
+  {
+    "type": "&",
+    "named": false
+  },
+  {
+    "type": "(",
+    "named": false
+  },
+  {
+    "type": ")",
+    "named": false
+  },
+  {
+    "type": ",",
+    "named": false
+  },
+  {
+    "type": ".",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": "<=",
+    "named": false
+  },
+  {
+    "type": "<=>",
+    "named": false
+  },
+  {
+    "type": "<~>",
+    "named": false
+  },
+  {
+    "type": "=>",
+    "named": false
+  },
+  {
+    "type": "?",
+    "named": false
+  },
+  {
+    "type": "[",
+    "named": false
+  },
+  {
+    "type": "]",
+    "named": false
+  },
+  {
+    "type": "all",
+    "named": false
+  },
+  {
+    "type": "assumption",
+    "named": false
+  },
+  {
+    "type": "axiom",
+    "named": false
+  },
+  {
+    "type": "cnf",
+    "named": false
+  },
+  {
+    "type": "comment",
+    "named": true,
+    "extra": true
+  },
+  {
+    "type": "conjecture",
+    "named": false
+  },
+  {
+    "type": "corollary",
+    "named": false
+  },
+  {
+    "type": "definition",
+    "named": false
+  },
+  {
+    "type": "fof",
+    "named": false
+  },
+  {
+    "type": "hypothesis",
+    "named": false
+  },
+  {
+    "type": "include",
+    "named": false
+  },
+  {
+    "type": "infix_equality",
+    "named": true
+  },
+  {
+    "type": "integer",
+    "named": true
+  },
+  {
+    "type": "lemma",
+    "named": false
+  },
+  {
+    "type": "negated_conjecture",
+    "named": false
+  },
+  {
+    "type": "plain",
+    "named": false
+  },
+  {
+    "type": "single_quoted",
+    "named": true
+  },
+  {
+    "type": "system_functor",
+    "named": true
+  },
+  {
+    "type": "theorem",
+    "named": false
+  },
+  {
+    "type": "type",
+    "named": false
+  },
+  {
+    "type": "unknown",
+    "named": false
+  },
+  {
+    "type": "variable",
+    "named": true
+  },
+  {
+    "type": "|",
+    "named": false
+  },
+  {
+    "type": "~",
+    "named": false
+  },
+  {
+    "type": "~&",
+    "named": false
+  },
+  {
+    "type": "~|",
+    "named": false
+  }
+]

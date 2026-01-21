@@ -1,0 +1,46 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "tptp",
+      "camelcase": "Tptp",
+      "title": "TPTP",
+      "scope": "source.tptp",
+      "file-types": [
+        ".p",
+        ".P",
+        ".S",
+        ".TPTP",
+        ".s",
+        ".tptp"
+      ],
+      "injection-regex": "^tptp$",
+      "class-name": "TreeSitterTptp"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "tptp parser",
+    "authors": [
+      {
+        "name": "esteban morales",
+        "email": "esteban.morales@miami.edu",
+        "url": "htpps://esteban-morales.onrender.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/pingusdelingus/tree-sitter-tptp",
+      "funding": "https://tptp.org/"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
